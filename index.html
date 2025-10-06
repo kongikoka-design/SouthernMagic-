@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>南部魔术视觉团队 — 让音乐拥有形状</title>
+<meta name="description" content="南部魔术视觉团队（Southern Magic Visual Studio）—— 一群来自不同地方的视觉魔术师，在南方的实验室里，研究声音与影像的魔法。MV / VJ / 三维动效 / 实验短片" />
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+<style>
+  :root{
+    --bg1: #030318;
+    --bg2: #0b1536;
+    --accent1: #6a3cff;
+    --accent2: #2dd4bf;
+    --glass: rgba(255,255,255,0.04);
+  }
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family: Inter, "Helvetica Neue", Arial, "Noto Sans SC", "PingFang SC", sans-serif;
+    background: radial-gradient(1200px 600px at 10% 10%, rgba(106,60,255,0.08), transparent),
+                radial-gradient(900px 500px at 90% 80%, rgba(45,212,191,0.04), transparent),
+                linear-gradient(180deg,var(--bg1), var(--bg2));
+    color:#e9eef8;
+    -webkit-font-smoothing:antialiased;
+  }
+  .stars { position:absolute; inset:0; background-image: radial-gradient(rgba(255,255,255,0.03) 1px, transparent 1px);
+           background-size: 6px 6px; opacity:0.35; pointer-events:none; mix-blend-mode:screen; }
+  .glass { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border:1px solid rgba(255,255,255,0.03); backdrop-filter: blur(6px); border-radius:12px; }
+  .cta { background: linear-gradient(90deg,var(--accent1), #ff9a66); color:#05060a; font-weight:700; padding:.6rem 1rem; border-radius:999px; display:inline-block; }
+  .muted { color: rgba(233,238,248,0.66); }
+  .project-thumb { width:100%; height:220px; object-fit:cover; border-radius:8px; display:block; }
+  @media (max-width:768px){ .project-thumb{ height:160px } .md\:grid-cols-2{ grid-template-columns: 1fr; } }
+  .pulse { animation: pulse 1.8s infinite ease-in-out; }
+  @keyframes pulse{0%{transform:translateY(0)}50%{transform:translateY(-3px)}100%{transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<header class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+  <div class="text-xl font-semibold">南部魔术视觉团队</div>
+  <nav class="space-x-4 text-sm muted">
+    <a href="#work" class="hover:underline">作品</a>
+    <a href="#services" class="hover:underline">服务</a>
+    <a href="#about" class="hover:underline">关于</a>
+    <a href="#contact" class="hover:underline">联系</a>
+  </nav>
+</header>
+
+<section class="min-h-[64vh] flex items-center px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">让音乐拥有形状</h1>
+      <p class="mt-4 text-lg muted">南部魔术视觉团队（Southern Magic Visual Studio）—— 一群来自不同地方的视觉魔术师，在南方的研究院内，用光、粒子与节奏施展视觉魔法。我们做 MV、VJ、三维动效与实验短片。</p>
+
+      <div class="mt-6 flex items-center space-x-4">
+        <a href="#work" class="cta pulse">观看魔法样片</a>
+        <a href="#contact" class="px-4 py-2 border border-white/10 rounded-md muted">预约 10 分钟概念沟通</a>
+      </div>
+
+      <ul class="mt-6 text-sm muted space-y-1">
+        <li>• 主理人：Kong（导演 / 编剧 / 动画总监）</li>
+        <li>• 技术栈：Blender · After Effects · TouchDesigner · Resolve</li>
+        <li>• 核心：节奏化视觉、体积光、粒子法术、叙事装置</li>
+      </ul>
+    </div>
+
+    <div class="glass p-2">
+      <video autoplay muted loop playsinline style="width:100%; height:340px; object-fit:cover; border-radius:8px;">
+        <source src="hero-magic.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="px-6 py-10">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-2xl font-bold mb-4">仪式 / 代表作品</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <article class="glass p-4">
+        <img class="project-thumb" src="proj-mv-200k.jpg" alt="20万 MV 项目（逐帧/导演）">
+        <h3 class="mt-3 font-semibold">逐帧动画 MV — 导演 / 编剧（示例）</h3>
+        <p class="mt-2 muted text-sm">项目预算 ¥200,000，混合逐帧手绘与三维场景，周期 4 个月。上线后在独立音乐圈与艺评处获积极反馈。</p>
+        <p class="mt-2 text-xs muted">工具：Blender · 手绘逐帧 · AE</p>
+      </article>
+
+      <article class="glass p-4">
+        <img class="project-thumb" src="proj-animation1.jpg" alt="音乐类实验动画 A">
+        <h3 class="mt-3 font-semibold">音乐系实验短片（A）</h3>
+        <p class="mt-2 muted text-sm">非线性叙事，探讨节奏与记忆的视觉化。曾参与小型展映与艺术节。</p>
+        <p class="mt-2 text-xs muted">工具：Blender · Resolve</p>
+      </article>
+
+      <article class="glass p-4">
+        <img class="project-thumb" src="proj-vj.jpg" alt="舞台 VJ / 演出视觉">
+        <h3 class="mt-3 font-semibold">舞台 VJ / 现场仪式视觉</h3>
+        <p class="mt-2 muted text-sm">长期 VJ 合作经验，制作循环视觉并与灯光、节拍联动，提升现场记忆点与氛围。</p>
+        <p class="mt-2 text-xs muted">工具：TouchDesigner · OBS · Blender</p>
+      </article>
+    </div>
+
+    <div class="mt-6">
+      <a href="#services" class="cta">查看服务与订制</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="px-6 py-10">
+  <div class="max-w-6xl mx-auto glass p-6">
+    <h2 class="text-2xl font-bold mb-4">服务与示例报价</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-4">
+        <h4 class="font-semibold">节奏化视觉短片（Tease）</h4>
+        <p class="muted text-sm mt-2">30s 节奏化视觉短片，适用于社媒与试听页。含 2 次小修，交付 MP4 + GIF。</p>
+        <p class="mt-3 font-bold">¥5,000 起</p>
+      </div>
+
+      <div class="p-4 border-l border-white/4">
+        <h4 class="font-semibold">MV（导演 / 动画 / 合成）</h4>
+        <p class="muted text-sm mt-2">完整 MV 项目（分镜、导演、动画、合成），按复杂度报价；可承接逐帧/手绘混合风格。</p>
+        <p class="mt-3 font-bold">示例项目：¥200,000（可议）</p>
+      </div>
+
+      <div class="p-4 border-l border-white/4">
+        <h4 class="font-semibold">演出视觉 / VJ 套餐</h4>
+        <p class="muted text-sm mt-2">定制 3–8 分钟循环素材、现场对接与技术测试，支持多演出设备格式。</p>
+        <p class="mt-3 font-bold">¥12,000 起</p>
+      </div>
+    </div>
+
+    <p class="mt-6 muted text-sm">付款：签约 40% 定金 → 中期验收 30% → 完稿 30%。含 7 天小修与简易技术支持。商业授权另议。</p>
+  </div>
+</section>
+
+<section id="about" class="px-6 py-10">
+  <div class="max-w-6xl mx-auto md:flex gap-8 items-start">
+    <div class="md:w-1/3">
+      <img src="portrait.jpg" alt="主理人 Kong" style="width:100%; border-radius:8px; object-fit:cover;" />
+    </div>
+    <div class="md:w-2/3">
+      <h2 class="text-2xl font-bold">关于南部魔术视觉团队</h2>
+      <p class="muted mt-3">南部魔术视觉团队成立于 2024 年。我们像不同地方的魔术师聚集在“南部魔术视觉研究院”，研究声音与影像之间的魔法。团队成员来自平面、三维、动画与现场视觉，擅长将音乐的节奏、情绪与叙事转译为视觉仪式。</p>
+
+      <p class="muted mt-3">主理人 Kong：1998 年生，陶瓷大学数字媒体艺术本科、云南艺术学院动画与数字艺术硕士。曾任数字艺术课程讲师，长期服务独立音乐人与厂牌，导演过 MV、短片并担任艺术指导。</p>
+
+      <p class="muted mt-3 text-sm">我们欢迎合作、驻地实验与品牌跨界。每个项目，我们都把它当作一次仪式，用视觉把音乐召唤出来。</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="px-6 py-10">
+  <div class="max-w-6xl mx-auto glass p-6">
+    <h2 class="text-2xl font-bold mb-4">联系 / 预约</h2>
+    <div class="md:flex gap-6">
+      <div class="md:w-1/2 muted">
+        <p>预约 10 分钟免费概念沟通，或发邮件索取完整作品集 PDF 与报价单。</p>
+        <p class="mt-4"><strong>微信：</strong></p>
+        <img src="wechat-qr.png" alt="微信二维码" style="width:160px; height:160px; object-fit:cover; border-radius:8px;" />
+        <p class="mt-3"><strong>邮箱：</strong>kong@example.com（请替换为真实邮箱）</p>
+        <p class="mt-2 text-sm muted">主理人：Kong · 南部魔术视觉团队</p>
+      </div>
+
+      <div class="md:w-1/2">
+        <form action="mailto:kong@example.com" method="post" enctype="text/plain" class="space-y-3">
+          <input name="姓名" placeholder="你的名字" class="w-full p-3 rounded bg-transparent border border-white/6" />
+          <input name="项目" placeholder="项目 / 歌曲名" class="w-full p-3 rounded bg-transparent border border-white/6" />
+          <textarea name="备注" placeholder="简单描述（时长 / 预算 / 交付期）" class="w-full p-3 rounded bg-transparent border border-white/6"></textarea>
+          <button class="cta" type="submit">发送请求</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="p-6 text-center muted">
+  © 南部魔术视觉团队 • Southern Magic Visual Studio — 让音乐拥有形状 · 主理人：Kong
+</footer>
+
+</body>
+</html>
